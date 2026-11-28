@@ -11,7 +11,7 @@ site_theme               : "air" # Options: "default", "air", "sunrise", "mint",
 title                    : "Franklin Fuchs"
 title_separator          : "-"
 name                     : &name "Franklin Fuchs"
-description              : &description "Franklin Fuchs, Data Science Manager at Mondelēz International: econometrics, forecasting and machine learning for marketing and portfolio decisions."
+description              : &description "Franklin Fuchs, Data Science Manager: econometrics, forecasting and machine learning for marketing and portfolio decisions."
 url                      : https://fuchsfranklin.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "https://github.com/fuchsfranklin/fuchsfranklin.github.io"
@@ -85,7 +85,7 @@ analytics:
 author:
   name             : "Franklin Fuchs"
   avatar           : "profile.png"
-  bio              : "Data Science Manager · Mondelēz"
+  bio              : "Data Science Manager"
   location         : "NYC"
   employer         :
   pubmed           : 
