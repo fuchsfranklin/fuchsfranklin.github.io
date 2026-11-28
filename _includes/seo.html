@@ -6,8 +6,9 @@
 {% endif %}
 {% assign seo_url = seo_url | default: site.github.url %}
 
-{% if page.title %}
-  {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
+{% assign page_title_for_seo = page.seo_title | default: page.title %}
+{% if page_title_for_seo and page_title_for_seo != "" %}
+  {% assign seo_title = page_title_for_seo | append: " " | append: site.title_separator | append: " " | append: site.title %}
 {% endif %}
 {% if seo_title %}
   {% assign seo_title = seo_title | markdownify | strip_html | strip_newlines | escape_once %}

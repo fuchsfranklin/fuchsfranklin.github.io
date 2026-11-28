@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: ""
+seo_title: "CV"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -36,7 +37,7 @@ Work
 * __Pfizer Digital Client Partners__ \- _Data Scientist - DRP Associate_ (Jun. 2024 - Jun. 2025)
   * Programming static and time-dependent forced ranking systems for target product profile support using various Multi-Objective Optimization Algorithms, including Evolutionary Algorithms, Reinforcement Learning, and Robust Portfolio Optimization in Python and R, also supporting expanding existing indications of Pfizer's current portfolio drugs under competing drug efficacy, safety, viability, and stakeholder preference functions.
   * Designing interactive D3, Python, and R-based visualizations to highlight the unmet needs areas for various demographic patient groups for diseases in Pfizer's drug portfolio, using AWS for visualization deployments/usage data collection and custom HTML/CSS for user interface styling.
-  * Extending internal/vendor data APIs with LLM functionality for accelerated unstructured and structured data ingestion, creating retrieval augmented generation systems with source citation, and (tabular data) disease evidence map generation using specialized decision science and topic expert LLM-based agents. 
+  * Extending internal/vendor data APIs with LLM functionality for faster unstructured and structured data ingestion, and built retrieval augmented generation systems with source citation and (tabular data) disease evidence map generation using specialized decision science and topic expert LLM-based agents. 
 
 * __Pfizer AI/ML/Analytics Enterprise Architecture and L&D Analytics__ \- _Software/Solution Engineer - DRP Associate_ (Jun. 2023 - Jun. 2024)
   * Prototyped architectural features including Vector Databases and Retrieval Augmented Generation for the internal Large Language/GPT Model with enterprise scalability as the primary priority, using AWS cloud-based tools and presenting results as an accessible Python/Streamlit-based interactive web-application.
@@ -45,13 +46,13 @@ Work
   * Created interactive dashboards and automated data visualization pipelines using a combination of Power BI, Tableau, Python, and Excel in the context of commercial and learning/development related outcomes data. 
 
 * __Pfizer Machine Learning and Computational Science Group__ \- _Data Scientist Intern_ (Jun. 2022 - Aug. 2022)
-	* Cooperated with Chemical Biology Group scientists to incrementally develop a MySQL database to store and query experiment, protein, and meta-data, thus also providing a deliverable that functioned as a proof of concept for other Pfizer groups with lacking proteomics data infrastructure.
+	* Cooperated with Chemical Biology Group scientists to incrementally develop a MySQL database to store and query experiment, protein, and meta-data, which also served as a proof of concept for other Pfizer groups without proteomics data infrastructure.
 	* Programmed an accessible R Shiny-based UI to set up experiments/rawfiles/samplesheets, load in raw/processed data, modify data with excel-like interactivity, create a drag-and-drop tool to map omics files and data, store mapped data in a SQL database, and query stored data based on user needs.
     * Wrote markdown-based usage instructions and recorded tutorial videos to guide future database and UI users.
     * Created and tested scripts/methods to extend the Pfizer R Statistical Tool for Quantitative Mass Spectrometry-Based Proteomics (MSstats) package to process and standardize data from multiple proteomics data sources.  
 
 * __Pfizer Simulation and Modeling Science Group__ \- _Software Development Intern_ (Jun. 2021 - Aug. 2021)
-	* Implemented an automated data pipeline in R, providing standardized computational proteomics cloud (SevenBridges) task execution and management capabilities.
+	* Implemented an automated data pipeline in R for standardized task execution and management on a computational proteomics cloud (SevenBridges).
 	* Optimized the functionality and speed of core pipeline elements, using APIs for virtual private cloud interfacing and MySQL database task logging.
     * Developed an R Shiny-based General User Interface, using reactivity, datatable, and dashboard layout elements to provide user-friendly access to pipeline tools.
     * Wrote Markdown-based documentation to provide software feature and usage instructions.
@@ -64,12 +65,12 @@ Work
 * __Nevada IDeA Network of Biomedical Research Excellence__ \- _Student Researcher ([INBRE UROP](https://med.unr.edu/inbre/programs-and-projects/student-training-programs/undergraduate-program) Award Funded)_ (Jan. 2020 - Jan. 2021)
 	* Developed a user-friendly R Shiny web-application to deploy the best-performing prediction model.
 	* Containerized parallelized R-based analyses in Docker and Singularity to minimize model training times on local high-performance computing clusters.
-	* Minimized class imbalance effects of models using case-weighted models, subsampling techniques, and robust performance evaluation metrics.
+	* Minimized class imbalance effects of models using case-weighted models, subsampling techniques, and imbalance-aware performance metrics.
 	* Used both supervised machine learning and traditional statistical methods for pediatric patient traumatic brain injury predictive modeling.
 
 * __UNR Department of Mathematics__ \- _Statistics Research Assistant_ (Aug. 2019 - Jan. 2020)
 	* Recommended future medical student outcome data collection and data evaluation strategies.
-	* Conducted R-based frequentist and bayesian regression analyses to assess the difference of the new UNR medical school curriculum.
+	* Conducted R-based frequentist and bayesian regression analyses to assess the effect of the new UNR medical school curriculum.
 	* Performed data cleaning, numerical/visual exploratory data analysis, and assumption checking on medical school datasets in R.
 
 * __Swiss Armed Forces Nuclear, Biological, Chemical Defense School__ \- _Biology Laboratory Specialist_ (Jul. 2016 - Dec. 2016)
@@ -126,4 +127,4 @@ Awards
   * 6,000 dollar undergraduate research funding, 1000 dollar mentor stipend, and weekly seminars on bioethics, medical grant writing, current biomedical practices, and preparation for a career in biomedical research (2020)
   
 * __1st Place, 2019 Capstone Statistical Computing Project Competition__
-  * For undergraduate research results and poster presentation regarding the bayesian modeling of medical student outcomes (2019)
+  * For undergraduate research results and poster presentation on the Bayesian modeling of medical student outcomes (2019)
