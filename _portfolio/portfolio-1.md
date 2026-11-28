@@ -2,6 +2,7 @@
 title: "Enhancing DataTrail Data Science Education: The BaltimoreTrails R Package and Dashboard"
 excerpt: "An R package and Shiny dashboard that bring Baltimore datasets into [DataTrail](https://www.datatrail.org/), the Johns Hopkins Bloomberg School of Public Health's data science training program, so students can practice on local data. This was my ScM thesis project."
 collection: portfolio
+project_year: 2023
 ---
 <br />
 [<i class="fa fa-fw fa-link" aria-hidden="true"></i>](https://fuchsfranklin25.shinyapps.io/shiny-examples/) Deployed Web-Application
