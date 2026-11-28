@@ -2,6 +2,7 @@
 permalink: /
 title: "About Me"
 excerpt: "About me"
+description: "Franklin Fuchs, data science manager in New York: forecasting, pricing and causal modeling for marketing decisions, plus LLM evaluation and retrieval work. ScM in Biostatistics from Johns Hopkins."
 author_profile: true
 redirect_from: 
   - /about/

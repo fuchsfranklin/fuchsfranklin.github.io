@@ -23,9 +23,9 @@ Education
 Skills
 ------
 * __Agentic Development Environments__: Kiro, GitHub Copilot
-* __Programming Languages__: R, Python, SQL, C++, C
-* __Software__: GCP, AWS, Databricks, BigQuery, NielsenIQ Discover (POS & Panel Data), Dataiku, Docker, Singularity, SLURM, Markdown, Shiny, LaTeX, Linux Shell, Office Suite, Git, and GitHub
-* __Modeling and Computing__: Multi-Objective Optimization, Classification, Regression, Retail Price Elasticity Modeling, Time Series Forecasting, Predictive Analytics, Feature Engineering, Variable Selection, Data Wrangling, Exploratory Data Analysis, High-Performance/Cluster Computing, Containerization, Database Design and Implementation, Web-Application Development, Interactive Data Visualization, LLM Infrastructure Testing/Development
+* __Programming Languages__: Python, SQL, R, C++, C, MATLAB
+* __Software__: GCP, AWS, Databricks, BigQuery, NielsenIQ Discover (POS & Panel Data), Dataiku, Tableau, Power BI, Snowflake, Docker, Singularity, SLURM, Shiny, LaTeX, Linux Shell, Git, and GitHub
+* __Modeling and Computing__: Multi-Objective Optimization, Classification, Regression, Retail Price Elasticity Modeling, Time Series Forecasting, Predictive Analytics, Feature Engineering, Data Wrangling, Variable Selection, Exploratory Data Analysis, Data Web-App Development, Database Design, Interactive Data Visualization, LLM Infrastructure Development, High-Performance/Cluster Computing, Containerization
 
 Work
 ------
@@ -35,9 +35,9 @@ Work
 * __Mondelēz Marketing, Strategy & Insights__ \- _Data Science Manager_ (Jun. 2025 - Apr. 2026)
 
 * __Pfizer Digital Client Partners__ \- _Data Scientist - DRP Associate_ (Jun. 2024 - Jun. 2025)
-  * Programming static and time-dependent forced ranking systems for target product profile support using various Multi-Objective Optimization Algorithms, including Evolutionary Algorithms, Reinforcement Learning, and Robust Portfolio Optimization in Python and R, also supporting expanding existing indications of Pfizer's current portfolio drugs under competing drug efficacy, safety, viability, and stakeholder preference functions.
-  * Designing interactive D3, Python, and R-based visualizations to highlight the unmet needs areas for various demographic patient groups for diseases in Pfizer's drug portfolio, using AWS for visualization deployments/usage data collection and custom HTML/CSS for user interface styling.
-  * Extending internal/vendor data APIs with LLM functionality for faster unstructured and structured data ingestion, and built retrieval augmented generation systems with source citation and (tabular data) disease evidence map generation using specialized decision science and topic expert LLM-based agents. 
+  * Programmed static and time-dependent forced ranking systems for target product profile support using various Multi-Objective Optimization Algorithms, including Evolutionary Algorithms, Reinforcement Learning, and Robust Portfolio Optimization in Python and R, and supported expanding the indications of Pfizer's current portfolio drugs under competing drug efficacy, safety, viability, and stakeholder preference functions.
+  * Designed interactive D3, Python, and R-based visualizations showing areas of unmet need for various demographic patient groups for diseases in Pfizer's drug portfolio, using AWS for visualization deployments/usage data collection and custom HTML/CSS for user interface styling.
+  * Extended internal/vendor data APIs with LLM functionality for faster unstructured and structured data ingestion, and built retrieval augmented generation systems with source citation and (tabular data) disease evidence map generation using specialized decision science and topic expert LLM-based agents. 
 
 * __Pfizer AI/ML/Analytics Enterprise Architecture and L&D Analytics__ \- _Software/Solution Engineer - DRP Associate_ (Jun. 2023 - Jun. 2024)
   * Prototyped architectural features including Vector Databases and Retrieval Augmented Generation for the internal Large Language/GPT Model with enterprise scalability as the primary priority, using AWS cloud-based tools and presenting results as an accessible Python/Streamlit-based interactive web-application.
@@ -104,8 +104,8 @@ Posters, Presentations, and Projects
 Teaching and Tutoring
 ------
 * __JHU Bloomberg School of Public Health__ \- _Teaching Assistant_ (Aug. 2022 - May. 2023)
-	* Teaching multiple discussion sections to help guide pre-medical and public health undergraduate students through a weekly problem set on topics related to the fundamentals of applied statistics and epidemiology.
-	* Grading quizzes and discussion problem sets.
+	* Taught multiple discussion sections to help guide pre-medical and public health undergraduate students through a weekly problem set on topics related to the fundamentals of applied statistics and epidemiology.
+	* Graded quizzes and discussion problem sets.
 
 * __UNR Honors College__ \- _Honors Peer Coach and Teaching Assistant_ (Aug. 2019 - May. 2021)
     * Taught, held office hours, and graded for an introductory honors course on academic integrity, undergraduate research, and professional networking.
