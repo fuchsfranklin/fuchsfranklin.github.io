@@ -5,7 +5,7 @@ collection: portfolio
 project_year: 2023
 ---
 <br />
-[<i class="fa fa-fw fa-link" aria-hidden="true"></i>](https://fuchsfranklin25.shinyapps.io/shiny-examples/) Deployed Web-Application
+[<i class="fa fa-fw fa-link" aria-hidden="true"></i>](https://fuchsfranklin25.shinyapps.io/shiny-examples/) Deployed Web-Application (can take half a minute to wake up)
 
 [<i class="fa fa-fw fa-code" aria-hidden="true"></i>](https://github.com/datatrail-jhu/BaltimoreTrails) GitHub Code Repository
 

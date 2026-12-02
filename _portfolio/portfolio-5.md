@@ -5,7 +5,7 @@ collection: portfolio
 project_year: 2019
 ---
 <br />
-[<i class="fa fa-fw fa-link" aria-hidden="true"></i>](https://rpubs.com/franklinfuchs/Regularization-Project) Deployed Programming Project
+[<i class="fa fa-fw fa-link" aria-hidden="true"></i>](https://rpubs.com/franklinfuchs/Regularization-Project) Deployed Programming Project (the 2020 version; its LASSO and ridge results were wrong, and the repo README has the corrected ones)
 
 [<i class="fa fa-fw fa-code" aria-hidden="true"></i>](https://github.com/fuchsfranklin/Regularization-Project) GitHub Code Repository
 

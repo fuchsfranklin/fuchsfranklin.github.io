@@ -5,7 +5,7 @@ collection: portfolio
 project_year: 2020
 ---
 <br />
-[<i class="fa fa-fw fa-link" aria-hidden="true"></i>](https://franklinfuchs.shinyapps.io/MCMC_Visual_Project/) Deployed Web-Application
+[<i class="fa fa-fw fa-link" aria-hidden="true"></i>](https://franklinfuchs.shinyapps.io/MCMC_Visual_Project/) Deployed Web-Application (the 2020 version; the repo has a 2026 fix for non-zero proposal means)
 
 [<i class="fa fa-fw fa-code" aria-hidden="true"></i>](https://github.com/fuchsfranklin/MCMC-Visualization-Project) GitHub Code Repository
 

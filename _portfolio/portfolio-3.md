@@ -5,9 +5,9 @@ collection: portfolio
 project_year: 2020
 ---
 <br />
-[<i class="fa fa-fw fa-link" aria-hidden="true"></i>](https://franklinfuchs.shinyapps.io/Pediatric-TBI-Prediction-Application/) Deployed Web-Application
+[<i class="fa fa-fw fa-link" aria-hidden="true"></i>](https://franklinfuchs.shinyapps.io/Pediatric-TBI-Prediction-Application/) Deployed Web-Application (the 2020 version)
 
-[<i class="fa fa-fw fa-code" aria-hidden="true"></i>](https://github.com/fuchsfranklin/Pediatric-TBI-Prediction-Application) GitHub Code Repository
+<i class="fa fa-fw fa-code" aria-hidden="true"></i> The code repository is private, because the model was trained on National Trauma Data Bank records, which can't be shared publicly. Its probabilities come from a model trained on SMOTE-balanced data, so they run higher than the real death rate of about 2%.
 
 ## Project Overview
 

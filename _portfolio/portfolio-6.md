@@ -5,9 +5,7 @@ collection: portfolio
 project_year: 2020
 ---
 <br />
-[<i class="fa fa-fw fa-link" aria-hidden="true"></i>](https://franklinfuchs.shinyapps.io/Personal-Website/) Deployed Web-Application
-
-[<i class="fa fa-fw fa-code" aria-hidden="true"></i>](https://github.com/fuchsfranklin/Personal-Website) GitHub Code Repository
+[<i class="fa fa-fw fa-code" aria-hidden="true"></i>](https://github.com/fuchsfranklin/Personal-Website) GitHub Code Repository (archived; the Shiny version is no longer hosted)
 
 ## Project Overview
 
