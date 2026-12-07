@@ -111,6 +111,7 @@ Twitter username (site.twitter.username), matching upstream behavior.
       "@context" : "http://schema.org",
       "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
       "name" : {{ site.social.name | default: site.name | append: "" | jsonify | replace: "<", '\u003c' }},
+      {% if site.author.bio %}"jobTitle" : {{ site.author.bio | jsonify }},{% endif %}
       "url" : {{ seo_url | jsonify }},
       "sameAs" : {{ site.social.links | jsonify }}
     }

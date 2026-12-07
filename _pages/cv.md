@@ -22,10 +22,10 @@ Education
 
 Skills
 ------
-* __Agentic Development Environments__: Kiro, GitHub Copilot
 * __Programming Languages__: Python, SQL, R, C++, C, MATLAB
-* __Software__: GCP, AWS, Databricks, BigQuery, retail POS & panel data, Dataiku, Tableau, Power BI, Snowflake, Docker, Singularity, SLURM, Shiny, LaTeX, Linux Shell, Git, and GitHub
-* __Modeling and Computing__: Multi-Objective Optimization, Classification, Regression, Retail Price Elasticity Modeling, Time Series Forecasting, Predictive Analytics, Feature Engineering, Data Wrangling, Variable Selection, Exploratory Data Analysis, Data Web-App Development, Database Design, Interactive Data Visualization, LLM Infrastructure Development, High-Performance/Cluster Computing, Containerization
+* __Modeling and Computing__: Machine Learning, Econometrics, Time Series Forecasting, Retail Price Elasticity Modeling, Causal Inference, Multi-Objective Optimization, Classification, Regression, Predictive Analytics, Feature Engineering, Data Wrangling, Variable Selection, Exploratory Data Analysis, Data Web-App Development, Database Design, Interactive Data Visualization, LLM Infrastructure Development, Retrieval-Augmented Generation (RAG), High-Performance/Cluster Computing, Containerization
+* __Software__: GCP, AWS, Databricks, Spark (PySpark), BigQuery, retail POS & panel data, Dataiku, Tableau, Power BI, Snowflake, Docker, Singularity, SLURM, Shiny, LaTeX, Linux Shell, Git, and GitHub
+* __Agentic Development Environments__: Kiro, GitHub Copilot
 
 Work
 ------
