@@ -13,3 +13,6 @@ assets/js/main.min.js
 
 # Private working files: resumes, cover letters, job analyses. Never commit.
 _private/
+
+# Editor settings
+.vscode/
