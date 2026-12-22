@@ -59,7 +59,7 @@
 
 .archive__item-excerpt {
   margin-top: 0;
-  font-size: $type-size-6;
+  font-size: 0.875em; // was $type-size-6 (0.75em); excerpts on the Projects and Blog lists read too small
 
   & + p {
     text-indent: 0;
